@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Built application files
+/dist
+/build
+
+# Dependency directories
+jspm_packages/
+
+# Test output
+/coverage
+
+# IDE files
+.idea/
+.vscode/
